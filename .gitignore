@@ -28,3 +28,5 @@ kubeconfig
 *.tfstate
 *.tfstate.*
 dev-keys/
+# Proxmox and Rancher course (HomelabOS Part 2): local-only repo, paid course material + Rancher kubeconfig tokens
+homelab-os-2/
